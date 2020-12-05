@@ -1,1 +1,1 @@
-![](![KakaoTalk_Photo_2020-12-05-16-39-28](https://user-images.githubusercontent.com/69755603/101237063-45d18080-3719-11eb-9bae-2196f7921e0f.jpg))
+![ERD](![KakaoTalk_Photo_2020-12-05-16-39-28](https://user-images.githubusercontent.com/69755603/101237063-45d18080-3719-11eb-9bae-2196f7921e0f.jpg))
