@@ -1,1 +1,1 @@
-![](/Users/changi/Desktop/NodeJS/KakaoTalk_Photo_2020-12-05-16-39-28.png)
+![](/Users/changi/Desktop/NodeJS/KakaoTalk_Photo_2020-12-05-16-39-28.jpg)
