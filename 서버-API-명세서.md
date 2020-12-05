@@ -38,7 +38,7 @@
             "songimageUri": "https://cdnimg.melon.co.kr/cm2/album/images/104/79/150/10479150_20200918102847_500.jpg/melon/resize/120/quality/80/optimize",
             "most": 1900
         },
-        ...
+        
 }
 
 //?rank=twentys
@@ -59,7 +59,7 @@
             "songimageUri": "https://cdnimg.melon.co.kr/cm2/album/images/105/18/190/10518190_20201113143007_500.jpg/melon/resize/120/quality/80/optimize",
             "twentys": 104
         }
-        ...
+        
 }
 
 
